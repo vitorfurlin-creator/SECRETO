@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Robux Premium</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at top right, #1e2640, #0f111a);
+            color: #f1f3f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .bg-circle {
+            position: absolute;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #00b0ff, #00e676);
+            filter: blur(80px);
+            opacity: 0.15;
+            z-index: 1;
+        }
+        .circle-1 { width: 300px; height: 300px; top: 10%; left: 15%; }
+        .circle-2 { width: 400px; height: 400px; bottom: 10%; right: 15%; background: linear-gradient(135deg, #7c4dff, #00b0ff); }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 40px 30px;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            background: linear-gradient(90deg, #00b0ff, #80d8ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Estilo da nova seção do Brave */
+        .brave-section {
+            background: rgba(255, 82, 82, 0.05);
+            border: 1px solid rgba(255, 90, 0, 0.2);
+            border-radius: 14px;
+            padding: 16px;
+            margin-bottom: 24px;
+            text-align: left;
+        }
+
+        .brave-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #ff5a00;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .brave-btn {
+            display: inline-block;
+            width: 100%;
+            text-align: center;
+            padding: 10px;
+            background: #ff5a00;
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: background 0.2s ease;
+            margin-top: 5px;
+        }
+
+        .brave-btn:hover {
+            background: #e04f00;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 13px;
+            color: #9aa0a6;
+            text-transform: uppercase;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px 16px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(0, 0, 0, 0.2);
+            color: #fff;
+            font-size: 16px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #00b0ff;
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(90deg, #00b0ff, #0081cb);
+            border: none;
+            border-radius: 12px;
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            background: linear-gradient(90deg, #00c3ff, #0091e6);
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .error-message {
+            color: #ff5252;
+            font-size: 13px;
+            margin-top: 8px;
+            display: none;
+        }
+
+        .success-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .success-message {
+            color: #00e676;
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .final-desc {
+            color: #b0b3b8;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="bg-circle circle-1"></div>
+<div class="bg-circle circle-2"></div>
+
+<div class="container">
+    <div id="etapa1" class="fade-in">
+        <h2>Painel secreto</h2>
+        
+        <!-- SEÇÃO ADICIONADA: PASSO 1 DO BRAVE -->
+        <div class="brave-section">
+            <div class="brave-title">1. Requisito Obrigatório</div>
+            <p style="font-size: 13px; color: #b0b3b8; margin-bottom: 10px;">Baixe e instale o navegador Brave na Play Store para não dar erro, se fazer pelo Chrome ou Google não vai tá caindo na sua conta</p>
+            <a href="https://play.google.com/store/apps/details?id=com.brave.browser" target="_blank" class="brave-btn">Baixar o BRAVE</a>
+        </div>
+
+        <div class="form-group">
+            <label for="username">Nome do Usuário</label>
+            <input type="text" id="username" placeholder="Digite seu nickname..." autocomplete="off">
+        </div>
+        <div class="form-group">
+            <label for="amount">Quantidade de Robux</label>
+            <input type="number" id="amount" placeholder="Ex: 800">
+        </div>
+        <button onclick="proximaEtapa()">Avançar</button>
+    </div>
+
+    <div id="etapa2" class="hidden">
+        <h2>Autenticação</h2>
+        <p style="color: #9aa0a6; font-size: 14px; margin-bottom: 24px;">Insira a senha de 4 dígitos para concluir.</p>
+        <div class="form-group">
+            <label for="pin">Senha de Acesso</label>
+            <input type="password" id="pin" maxlength="4" placeholder="••••" style="text-align: center; font-size: 24px; letter-spacing: 8px;">
+            <div id="erro-senha" class="error-message">❌ Senha inválida. Tente novamente!</div>
+        </div>
+        <button onclick="verificarSenha()">Confirmar Código</button>
+    </div>
+
+    <div id="etapa3" class="hidden">
+        <span class="success-icon">🎉</span>
+        <div class="success-message">Simulação Concluída!</div>
+        <p class="final-desc" id="texto-final"></p>
+        <p style="color: #00b0ff; font-size: 12px; margin-top: 15px; font-style: italic;">Redirecionando em instantes...</p>
+    </div>
+</div>
+
+<script>
+    let usuario = "";
+    let quantidadeRobux = 0;
+
+    function proximaEtapa() {
+        const nameInput = document.getElementById('username').value.trim();
+        const amountInput = document.getElementById('amount').value.trim();
+
+        if (nameInput === "" || amountInput === "") {
+            alert("Por favor, preencha todos os campos.");
+            return;
+        }
+
+        usuario = nameInput;
+        quantidadeRobux = amountInput;
+
+        document.getElementById('etapa1').classList.add('hidden');
+        document.getElementById('etapa2').classList.remove('hidden');
+        document.getElementById('etapa2').classList.add('fade-in');
+    }
+
+    function verificarSenha() {
+        const pinInput = document.getElementById('pin').value;
+        const erroDiv = document.getElementById('erro-senha');
+
+        if (pinInput === "1011") {
+            erroDiv.style.display = "none";
+            
+            document.getElementById('etapa2').classList.add('hidden');
+            document.getElementById('etapa3').classList.remove('hidden');
+            document.getElementById('etapa3').classList.add('fade-in');
+            
+            // Exibe o resultado direto na tela bonita de sucesso
+            document.getElementById('texto-final').innerHTML = `O envio simulado de <strong>${quantidadeRobux} Robux</strong> para o jogador <strong>"${usuario}"</strong> foi validado com sucesso!`;
+            
+            // Aguarda 2 segundos (2000 milissegundos) para o usuário ler e depois redireciona
+            setTimeout(function() {
+                window.location.href = "https://azvxs58.github.io/Sit1/";
+            }, 2000);
+
+        } else {
+            erroDiv.style.display = "block";
+            document.getElementById('pin').value = "";
+            document.getElementById('pin').focus();
+        }
+    }
+
+    // Permite que o usuário aperte "Enter" no teclado para confirmar a senha
+    document.getElementById('pin').addEventListener('keypress', function(event) {
+        if (event.key === 'Enter') {
+            verificarSenha();
+        }
+    });
+</script>
+
+</body>
+</html>
+
